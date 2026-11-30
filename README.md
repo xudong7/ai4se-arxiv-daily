@@ -1,4 +1,4 @@
-## Updated on 2026.11.23
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -1299,12 +1299,12 @@
 |**2026-09-03**|**Fresh Memory, Stale Plans: Dependency-Scoped Validation for Distributed LLM-Agent Memory**|Evan Chen et.al.|[2609.03340](http://arxiv.org/abs/2609.03340)|null|
 |**2026-09-03**|**Latency-Aware Orchestration for Multi-Agent LLM Workflows on Heterogeneous GPUs**|Jinghao Wang et.al.|[2609.03335](http://arxiv.org/abs/2609.03335)|null|
 |**2026-09-03**|**Less Is Moral: A CHARMing Framework for Moral Foundations Detection in Endorsement Behaviour**|Huixiang Fu et.al.|[2609.03330](http://arxiv.org/abs/2609.03330)|null|
-|**2026-09-03**|**Decoupling Turn-Taking from Semantics: A Decoupled Data Approach for Finite-State-Machine-Based Full-Duplex Dialogue**|Yihang Li et.al.|[2609.03321](http://arxiv.org/abs/2609.03321)|null|
+|**2026-09-03**|**Decoupling Turn-Taking from Semantics: A Decoupled Data Approach for Finite-State-Machine-Based Full-Duplex Dialogue**|Yihang Li et.al.|[2609.03321](http://arxiv.org/abs/2609.03321)|**[link](https://github.com/Liyht/def-fsm)**|
 |**2026-09-03**|**SelfDR: Self-Distillation from Reasoning for LLM-Based Recommendation**|Chumeng Jiang et.al.|[2609.03313](http://arxiv.org/abs/2609.03313)|null|
 |**2026-09-03**|**DoPR: Reusable Compressed Document Prefixes for Efficient LLM Reranking**|Beiya Dai et.al.|[2609.03311](http://arxiv.org/abs/2609.03311)|null|
 |**2026-09-03**|**TIPCODER: Reinforcement Learning Boosted Test-time Instruction Proposer for Code Generation**|Minyu Chen et.al.|[2609.03309](http://arxiv.org/abs/2609.03309)|null|
 |**2026-09-03**|**Refusing the Impossible: A Taxonomy and Benchmark for Code Hallucination in Large Language Models**|Vishnu Asutosh Dasu et.al.|[2609.03267](http://arxiv.org/abs/2609.03267)|null|
-|**2026-09-03**|**What Else Needs Fixing? Exploring Cost-Effective Test-Time Compute for Revision Propagation in Artifacts Generated Through Conversation**|Daisuke Kikuta et.al.|[2609.03254](http://arxiv.org/abs/2609.03254)|null|
+|**2026-09-03**|**What Else Needs Fixing? Exploring Cost-Effective Test-Time Compute for Revision Propagation in Artifacts Generated Through Conversation**|Daisuke Kikuta et.al.|[2609.03254](http://arxiv.org/abs/2609.03254)|**[link](https://github.com/ntt-dkiku/llm-revision-propagation)**|
 |**2026-09-03**|**Trust Me, I'm Your Developer: Self-Issued Authentication in Large Language Models**|Syed Ghazanfar Abbas et.al.|[2609.03247](http://arxiv.org/abs/2609.03247)|null|
 |**2026-09-03**|**Speculative Macro Commit for Faster Tool-Using Agents**|Zeyu Liu et.al.|[2609.03236](http://arxiv.org/abs/2609.03236)|null|
 |**2026-09-03**|**SGD-KV: Summarization Guided KV Cache Compression**|Zeyu Liu et.al.|[2609.03235](http://arxiv.org/abs/2609.03235)|null|
@@ -4963,7 +4963,7 @@
 |**2026-01-23**|**TangramPuzzle: Evaluating Multimodal Large Language Models with Compositional Spatial Reasoning**|Daixian Liu et.al.|[2601.16520](http://arxiv.org/abs/2601.16520)|null|
 |**2026-01-23**|**DANCE: Dynamic, Available, Neighbor-gated Condensation for Federated Text-Attributed Graphs**|Zekai Chen et.al.|[2601.16519](http://arxiv.org/abs/2601.16519)|null|
 |**2026-01-23**|**Rethinking Large Language Models For Irregular Time Series Classification In Critical Care**|Feixiang Zheng et.al.|[2601.16516](http://arxiv.org/abs/2601.16516)|null|
-|**2026-01-23**|**SearchLLM: Detecting LLM Paraphrased Text by Measuring the Similarity with Regeneration of the Candidate Source via Search Engine**|Hoang-Quoc Nguyen-Son et.al.|[2601.16512](http://arxiv.org/abs/2601.16512)|null|
+|**2026-01-23**|**SearchLLM: Detecting LLM Paraphrased Text by Measuring the Similarity with Regeneration of the Candidate Source via Search Engine**|Hoang-Quoc Nguyen-Son et.al.|[2601.16512](http://arxiv.org/abs/2601.16512)|**[link](https://github.com/quocnsh/SearchLLM)**|
 |**2026-01-23**|**Is Length Really A Liability? An Evaluation of Multi-turn LLM Conversations using BoolQ**|Karl Neergaard et.al.|[2601.16508](http://arxiv.org/abs/2601.16508)|null|
 |**2026-01-23**|**REprompt: Prompt Generation for Intelligent Software Development Guided by Requirements Engineering**|Junjie Shi et.al.|[2601.16507](http://arxiv.org/abs/2601.16507)|null|
 |**2026-01-23**|**SafeThinker: Reasoning about Risk to Deepen Safety Beyond Shallow Alignment**|Xianya Fang et.al.|[2601.16506](http://arxiv.org/abs/2601.16506)|null|
@@ -5785,7 +5785,7 @@
 |**2025-12-17**|**Darth Vecdor: An Open-Source System for Generating Knowledge Graphs Through Large Language Model Queries**|Jonathan A. Handler et.al.|[2512.15906](http://arxiv.org/abs/2512.15906)|null|
 |**2025-12-17**|**PediatricAnxietyBench: Evaluating Large Language Model Safety Under Parental Anxiety and Pressure in Pediatric Consultations**|Vahideh Zolfaghari et.al.|[2512.15894](http://arxiv.org/abs/2512.15894)|null|
 |**2025-12-17**|**VET Your Agent: Towards Host-Independent Autonomy via Verifiable Execution Traces**|Artem Grigor et.al.|[2512.15892](http://arxiv.org/abs/2512.15892)|null|
-|**2025-12-17**|**Seeing Beyond Words: Self-Supervised Visual Learning for Multimodal Large Language Models**|Davide Caffagni et.al.|[2512.15885](http://arxiv.org/abs/2512.15885)|null|
+|**2025-12-17**|**Seeing Beyond Words: Self-Supervised Visual Learning for Multimodal Large Language Models**|Davide Caffagni et.al.|[2512.15885](http://arxiv.org/abs/2512.15885)|**[link](https://github.com/aimagelab/JARVIS)**|
 |**2025-12-17**|**HEPTAPOD: Orchestrating High Energy Physics Workflows Towards Autonomous Agency**|Tony Menzo et.al.|[2512.15867](http://arxiv.org/abs/2512.15867)|null|
 |**2025-12-17**|**Dynamic Rebatching for Efficient Early-Exit Inference with DREX**|Xuting Liu et.al.|[2512.15705](http://arxiv.org/abs/2512.15705)|null|
 |**2025-12-17**|**FrontierCS: Evolving Challenges for Evolving Intelligence**|Qiuyang Mang et.al.|[2512.15699](http://arxiv.org/abs/2512.15699)|null|
@@ -6461,8 +6461,8 @@
 |**2025-11-13**|**GraphIF: Enhancing Multi-Turn Instruction Following for Large Language Models with Relation Graph Prompt**|Zhenhe Li et.al.|[2511.10051](http://arxiv.org/abs/2511.10051)|null|
 |**2025-11-13**|**Continuous Benchmark Generation for Evaluating Enterprise-scale LLM Agents**|Divyanshu Saxena et.al.|[2511.10049](http://arxiv.org/abs/2511.10049)|null|
 |**2025-11-13**|**Efficient Thought Space Exploration through Strategic Intervention**|Ziheng Li et.al.|[2511.10038](http://arxiv.org/abs/2511.10038)|null|
-|**2025-11-13**|**Beyond ReAct: A Planner-Centric Framework for Complex Tool-Augmented LLM Reasoning**|Xiaolong Wei et.al.|[2511.10037](http://arxiv.org/abs/2511.10037)|null|
-|**2025-11-13**|**ChEmREF: Evaluating Language Model Readiness for Chemical Emergency Response**|Risha Surana et.al.|[2511.10027](http://arxiv.org/abs/2511.10027)|null|
+|**2025-11-13**|**Beyond ReAct: A Planner-Centric Framework for Complex Tool-Augmented LLM Reasoning**|Xiaolong Wei et.al.|[2511.10037](http://arxiv.org/abs/2511.10037)|**[link](https://github.com/weixiaolong94-hub/Beyond-React)**|
+|**2025-11-13**|**ChEmREF: Evaluating Language Model Readiness for Chemical Emergency Response**|Risha Surana et.al.|[2511.10027](http://arxiv.org/abs/2511.10027)|**[link](https://github.com/dill-lab/ChEmREF)**|
 |**2025-11-13**|**Grating haptic perception through touchscreen: Sighted vs. Visually Impaired**|Yichen Gao et.al.|[2511.10026](http://arxiv.org/abs/2511.10026)|null|
 |**2025-11-13**|**Efficient Automated Diagnosis of Retinopathy of Prematurity by Customize CNN Models**|Farzan Saeedi et.al.|[2511.10023](http://arxiv.org/abs/2511.10023)|null|
 |**2025-11-13**|**fastbmRAG: A Fast Graph-Based RAG Framework for Efficient Processing of Large-Scale Biomedical Literature**|Guofeng Meng et.al.|[2511.10014](http://arxiv.org/abs/2511.10014)|null|
@@ -6893,7 +6893,7 @@
 |**2025-10-21**|**Dynamic Evaluation for Oversensitivity in LLMs**|Sophia Xiao Pu et.al.|[2510.19005](http://arxiv.org/abs/2510.19005)|null|
 |**2025-10-21**|**Robust Driving QA through Metadata-Grounded Context and Task-Specific Prompts**|Seungjun Yu et.al.|[2510.19001](http://arxiv.org/abs/2510.19001)|null|
 
-<p align=right>(<a href=#updated-on-20261123>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

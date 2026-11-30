@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.11.23
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## ai4se
@@ -251,7 +251,7 @@ layout: default
 |**2026-10-23**|**Fast and Useful: Adapting Distilled Generators for Visual Learning**|Patryk Bartkowiak et.al.|[2610.32512](http://arxiv.org/abs/2610.32512)|null|
 |**2026-10-23**|**MusicTwins: Training Audio-Language Models to Listen like Their Persona**|Milan Liessens Dujardin et.al.|[2610.32495](http://arxiv.org/abs/2610.32495)|null|
 |**2026-10-23**|**Accordion: Elastic-Depth Inference via Fixed-Prefix Layer Looping**|Yudong Zhang et.al.|[2610.32492](http://arxiv.org/abs/2610.32492)|null|
-|**2026-10-23**|**PCFBench: How Far Can Large Vision-Language Models Go in Physics-aware Photonic Inverse Design?**|Shengchao Chen et.al.|[2610.32485](http://arxiv.org/abs/2610.32485)|null|
+|**2026-10-23**|**PCFBench: How Far Can Large Vision-Language Models Go in Physics-aware Photonic Inverse Design?**|Shengchao Chen et.al.|[2610.32485](http://arxiv.org/abs/2610.32485)|**[link](https://github.com/shengchaochen82/PCF-Bench-Eval)**|
 |**2026-10-23**|**When Agents Fail: Model or Harness--Who's to Blame?**|Shao Zhang et.al.|[2610.32483](http://arxiv.org/abs/2610.32483)|null|
 |**2026-10-23**|**WaitLens: Temporal VLM-Based Adaptive Waiting for Industrial GUI Testing Agents**|Shika Ikeura et.al.|[2610.32482](http://arxiv.org/abs/2610.32482)|null|
 |**2026-10-23**|**CauProphet: Teaching Agents to Develop Causal Cognition like Humans**|Kaiwen Wu et.al.|[2610.32477](http://arxiv.org/abs/2610.32477)|null|
@@ -1982,7 +1982,7 @@ layout: default
 |**2026-07-20**|**Is Progressive Disclosure All You Need for Long-Context Agents?**|Yifeng He et.al.|[2607.17598](http://arxiv.org/abs/2607.17598)|null|
 |**2026-07-20**|**Detection, Attribution, Narration: An End-to-End Pipeline for Explainable Money Mule Identification**|Yuge Zhang et.al.|[2607.17586](http://arxiv.org/abs/2607.17586)|null|
 |**2026-07-20**|**A Dual-Hypothesis Reasoning Framework for LLM Guardrails**|Md Asiful Islam et.al.|[2607.17575](http://arxiv.org/abs/2607.17575)|null|
-|**2026-07-20**|**CoCurve: Cross-Module Co-Pruning Curvature for Training-Free Structured LLM Pruning**|Zhiren Gong et.al.|[2607.17568](http://arxiv.org/abs/2607.17568)|null|
+|**2026-07-20**|**CoCurve: Cross-Module Co-Pruning Curvature for Training-Free Structured LLM Pruning**|Zhiren Gong et.al.|[2607.17568](http://arxiv.org/abs/2607.17568)|**[link](https://github.com/GongZhiren/CoCurve)**|
 |**2026-07-20**|**ZifaMem: Structured Memory for Persona, Preference, and Emotional Continuity in AI Companions**|Jingzhe Fang et.al.|[2607.17564](http://arxiv.org/abs/2607.17564)|null|
 |**2026-07-20**|**Retain or Consolidate? Budget-Dependent Operator Selection for Language Agent Memory**|Qingcan Kang et.al.|[2607.17545](http://arxiv.org/abs/2607.17545)|null|
 |**2026-07-20**|**Program Synthesis for Simulation-Based Inference: Joint Model Selection and Parameter Estimation**|Siddharth Mishra-Sharma et.al.|[2607.17540](http://arxiv.org/abs/2607.17540)|null|
@@ -6086,7 +6086,7 @@ layout: default
 |**2025-12-04**|**GovBench: Benchmarking LLM Agents for Real-World Data Governance Workflows**|Zhou Liu et.al.|[2512.04416](http://arxiv.org/abs/2512.04416)|null|
 |**2025-12-04**|**Executable Governance for AI: Translating Policies into Rules Using LLMs**|Gautam Varma Datla et.al.|[2512.04408](http://arxiv.org/abs/2512.04408)|null|
 |**2025-12-04**|**pHapCompass: Probabilistic Assembly and Uncertainty Quantification of Polyploid Haplotype Phase**|Marjan Hosseini et.al.|[2512.04393](http://arxiv.org/abs/2512.04393)|null|
-|**2025-12-04**|**Learning to Orchestrate Agents in Natural Language with the Conductor**|Stefan Nielsen et.al.|[2512.04388](http://arxiv.org/abs/2512.04388)|null|
+|**2025-12-04**|**Learning to Orchestrate Agents in Natural Language with the Conductor**|Stefan Nielsen et.al.|[2512.04388](http://arxiv.org/abs/2512.04388)|**[link](https://github.com/xiao98/mini-conductor)**|
 |**2025-12-04**|**AgentBay: A Hybrid Interaction Sandbox for Seamless Human-AI Intervention in Agentic Systems**|Yun Piao et.al.|[2512.04367](http://arxiv.org/abs/2512.04367)|null|
 |**2025-12-04**|**Efficient Reinforcement Learning with Semantic and Token Entropy for LLM Reasoning**|Hongye Cao et.al.|[2512.04359](http://arxiv.org/abs/2512.04359)|**[link](https://github.com/zldscr0/SENT)**|
 |**2025-12-04**|**Mitigating Object and Action Hallucinations in Multimodal LLMs via Self-Augmented Contrastive Alignment**|Kai-Po Chang et.al.|[2512.04356](http://arxiv.org/abs/2512.04356)|null|
