@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -617,16 +617,16 @@
 |**2026-10-15**|**MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering**|Shangheng Du et.al.|[2610.22344](http://arxiv.org/abs/2610.22344)|**[link](https://github.com/InternScience/MLExpert)**|
 |**2026-10-15**|**Evaluation Awareness Beyond English: Do LLMs Act Differently When Tested in Indic Languages?**|Trizal Garg et.al.|[2610.22333](http://arxiv.org/abs/2610.22333)|null|
 |**2026-10-15**|**Designing Transformers for Continuous Diffusion Language Models**|Weijian Luo et.al.|[2610.22330](http://arxiv.org/abs/2610.22330)|null|
-|**2026-10-15**|**Training Reasoning Models to Generate Diverse Scientific Ideas**|Manya Wadhwa et.al.|[2610.22324](http://arxiv.org/abs/2610.22324)|null|
+|**2026-10-15**|**Training Reasoning Models to Generate Diverse Scientific Ideas**|Manya Wadhwa et.al.|[2610.22324](http://arxiv.org/abs/2610.22324)|**[link](https://github.com/ManyaWadhwa/diverge_ideation)**|
 |**2026-10-15**|**A team of Gemini 4 Argon agents beats Minecraft**|Maxence Faldor et.al.|[2610.22319](http://arxiv.org/abs/2610.22319)|null|
 |**2026-10-15**|**Learning to Steer LLM Agents and Multi-Agent Systems**|Leyang Shen et.al.|[2610.22316](http://arxiv.org/abs/2610.22316)|null|
 |**2026-10-15**|**MindEval2: Clinically Grounded Patients and Rubrics for Evaluating Language Models in Mental Health Support**|John Mendonça et.al.|[2610.22314](http://arxiv.org/abs/2610.22314)|null|
-|**2026-10-15**|**Grid-Bench: Can LLMs Predict How Discrete Worlds Change?**|Zixiang Xu et.al.|[2610.22312](http://arxiv.org/abs/2610.22312)|null|
+|**2026-10-15**|**Grid-Bench: Can LLMs Predict How Discrete Worlds Change?**|Zixiang Xu et.al.|[2610.22312](http://arxiv.org/abs/2610.22312)|**[link](https://github.com/grid-bench/Grid-Bench)**|
 |**2026-10-15**|**AI Consilium: a Benchmark of LLM Clinical Multidisciplinary Second Opinions**|Alexey A. Bokov et.al.|[2610.22298](http://arxiv.org/abs/2610.22298)|null|
 |**2026-10-15**|**Private Retrieval Augmented Generation via Random Projection**|Dixi Yao et.al.|[2610.22297](http://arxiv.org/abs/2610.22297)|null|
 |**2026-10-15**|**Towards Continual Learning: Mitigating Forgetting With Subspace Tuning**|Arnav Chavan et.al.|[2610.22293](http://arxiv.org/abs/2610.22293)|null|
 |**2026-10-15**|**CAT-alyzing Honesty: Continuous Adversarial Training for Transferable LLM Honesty**|Yuan-Chen Chang et.al.|[2610.22292](http://arxiv.org/abs/2610.22292)|null|
-|**2026-10-15**|**EliteReplay: Preserving Diverse Solutions in RL Post-Training via Quality-Diversity Search**|Hanane Nour Moussa et.al.|[2610.22290](http://arxiv.org/abs/2610.22290)|null|
+|**2026-10-15**|**EliteReplay: Preserving Diverse Solutions in RL Post-Training via Quality-Diversity Search**|Hanane Nour Moussa et.al.|[2610.22290](http://arxiv.org/abs/2610.22290)|**[link](https://github.com/skai-research/EliteReplay)**|
 |**2026-10-15**|**Counterexamples to the ordinary Fried conjecture near hyperbolic metrics**|Simon Becker et.al.|[2610.22281](http://arxiv.org/abs/2610.22281)|null|
 |**2026-10-15**|**Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries**|Anikait Singh et.al.|[2610.22273](http://arxiv.org/abs/2610.22273)|null|
 |**2026-10-15**|**BitSparse: Compact Activation Storage for ReLU Feed-Forward Networks**|Max Zhu et.al.|[2610.22256](http://arxiv.org/abs/2610.22256)|null|
@@ -7093,7 +7093,7 @@
 |**2025-10-21**|**Dynamic Evaluation for Oversensitivity in LLMs**|Sophia Xiao Pu et.al.|[2510.19005](http://arxiv.org/abs/2510.19005)|null|
 |**2025-10-21**|**Robust Driving QA through Metadata-Grounded Context and Task-Specific Prompts**|Seungjun Yu et.al.|[2510.19001](http://arxiv.org/abs/2510.19001)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
