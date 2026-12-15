@@ -1,4 +1,4 @@
-## Updated on 2026.12.11
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -254,7 +254,7 @@
 |**2026-11-30**|**What Does Tool Ablation Measure? A Text-to-SQL Agent Study**|Saksonita Khoeurn et.al.|[2611.41327](http://arxiv.org/abs/2611.41327)|null|
 |**2026-11-30**|**Evaluating Customer Simulators: How Well Do They Mimic Humans?**|Morgan Veyret et.al.|[2611.41302](http://arxiv.org/abs/2611.41302)|null|
 |**2026-11-30**|**NavA11y: A Dynamic Analysis Approach for WCAG 2.4 Focus-Behavior Evaluation**|Abu Jafar Saifullah et.al.|[2611.41283](http://arxiv.org/abs/2611.41283)|null|
-|**2026-11-30**|**JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows**|Zhichao Liu et.al.|[2611.41281](http://arxiv.org/abs/2611.41281)|null|
+|**2026-11-30**|**JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows**|Zhichao Liu et.al.|[2611.41281](http://arxiv.org/abs/2611.41281)|**[link](https://github.com/liuyaojialiuyaojia/JailFlowEval)**|
 |**2026-11-30**|**SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?**|Feng Chen et.al.|[2611.41278](http://arxiv.org/abs/2611.41278)|null|
 |**2026-11-30**|**WMem: Learning to Remember by Modeling Memory Dynamics with World Models**|Huizu Lin et.al.|[2611.41270](http://arxiv.org/abs/2611.41270)|null|
 |**2026-11-30**|**Post-training weight repair for simulation-based inference**|Benedikt Maier et.al.|[2611.41264](http://arxiv.org/abs/2611.41264)|null|
@@ -816,7 +816,7 @@
 |**2026-10-08**|**Caught in the Act: Probes Effectively Detect Sabotage and Catch Unverbalized Deception**|Oskar J. Hollinsworth et.al.|[2610.12445](http://arxiv.org/abs/2610.12445)|null|
 |**2026-10-08**|**WOVEN: Weaving Visual World Modeling into Multimodal LLMs**|Zheyu Fan et.al.|[2610.12417](http://arxiv.org/abs/2610.12417)|null|
 |**2026-10-08**|**ORCAGen: Orchestrating Context-Aware Malware Deception with RAG-Guided Generative AI**|Shihab Ahmed et.al.|[2610.12415](http://arxiv.org/abs/2610.12415)|null|
-|**2026-10-08**|**Predicting Alignment Generalization with Value Representations**|Andy Liu et.al.|[2610.12410](http://arxiv.org/abs/2610.12410)|null|
+|**2026-10-08**|**Predicting Alignment Generalization with Value Representations**|Andy Liu et.al.|[2610.12410](http://arxiv.org/abs/2610.12410)|**[link](https://github.com/andyjliu/value-generalization)**|
 |**2026-10-08**|**Long Text to Predictive Features: LLM-Guided Blockwise Feature Engineering via Executable Program Search**|Ziming Dai et.al.|[2610.12390](http://arxiv.org/abs/2610.12390)|null|
 |**2026-10-08**|**OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport**|Babak Barazandeh et.al.|[2610.12375](http://arxiv.org/abs/2610.12375)|null|
 |**2026-10-08**|**Which Skill to Distill? SGUID: Selecting a Compact Skill Bank for Model-Skill Co-Evolution**|Yuhan Liu et.al.|[2610.12367](http://arxiv.org/abs/2610.12367)|null|
@@ -2051,7 +2051,7 @@
 |**2026-07-30**|**Agentic Metaverse Services: A New As-a-Service Paradigm**|Xiaofei Xu et.al.|[2607.28242](http://arxiv.org/abs/2607.28242)|null|
 |**2026-07-30**|**EMBL AI Librarian: Life-Sciences Knowledge Layer for AI Agents**|Luigi Sigillo et.al.|[2607.28229](http://arxiv.org/abs/2607.28229)|null|
 |**2026-07-30**|**Bridging Probabilistic LLMs and Deterministic Statistical Validation: The PROVE Multi-Agent Framework for Clinical Trial Reporting**|Zhaohua Lu et.al.|[2607.28218](http://arxiv.org/abs/2607.28218)|null|
-|**2026-07-30**|**Vibe-FDTR: An agent-oriented framework for reproducible frequency-domain thermoreflectance data analysis**|Fuwei Yang et.al.|[2607.28200](http://arxiv.org/abs/2607.28200)|null|
+|**2026-07-30**|**Vibe-FDTR: An agent-oriented framework for reproducible frequency-domain thermoreflectance data analysis**|Fuwei Yang et.al.|[2607.28200](http://arxiv.org/abs/2607.28200)|**[link](https://github.com/yfwsunny/Vibe_FDTR)**|
 |**2026-07-30**|**Fidelity Is Not Safety: Gently-Compressed LLMs Pass Every Data-Free Quality Guard Yet Invent Procedure Steps in Agentic Execution**|I. Kennedy et.al.|[2607.28196](http://arxiv.org/abs/2607.28196)|null|
 |**2026-07-30**|**The MADRS Pipeline: Supporting Depression Assessment in Clinical Trials**|Mila Fodor et.al.|[2607.28190](http://arxiv.org/abs/2607.28190)|null|
 |**2026-07-30**|**Old Tricks, New Models: How Simple Image Transformations Break Modern AI-based Content Moderation**|Marco Alecci et.al.|[2607.28187](http://arxiv.org/abs/2607.28187)|null|
@@ -2558,7 +2558,7 @@
 |**2026-06-30**|**Which Tokens Matter? Adaptive Token Selection for RLVR with the Relative Surprisal Index**|Outongyi Lv et.al.|[2606.31575](http://arxiv.org/abs/2606.31575)|null|
 |**2026-06-30**|**FormIDEAble: Safe and Socially-aware Autonomous Systems**|Livia Lestingi et.al.|[2606.31572](http://arxiv.org/abs/2606.31572)|null|
 |**2026-06-30**|**ACE: Pluggable Adaptive Context Elasticizer across Agents**|Ning Liao et.al.|[2606.31564](http://arxiv.org/abs/2606.31564)|null|
-|**2026-06-30**|**AutoTrainess: Teaching Language Models to Improve Language Models Autonomously**|Zhaojian Yu et.al.|[2606.31551](http://arxiv.org/abs/2606.31551)|null|
+|**2026-06-30**|**AutoTrainess: Teaching Language Models to Improve Language Models Autonomously**|Zhaojian Yu et.al.|[2606.31551](http://arxiv.org/abs/2606.31551)|**[link](https://github.com/simple-agent-lab/AutoTrainess)**|
 |**2026-06-30**|**On the Convergence of Self-Improving Online LLM Alignment**|Xudong Wu et.al.|[2606.31524](http://arxiv.org/abs/2606.31524)|null|
 |**2026-06-30**|**FinPersona-Bench: A Benchmark for Longitudinal Psychometric Stability of Autonomous Financial Agents**|Muhammad Usman Safder et.al.|[2606.31522](http://arxiv.org/abs/2606.31522)|null|
 |**2026-06-30**|**RaBitQCache: Rotated Binary Quantization for KVCache in Long Context LLM Inference**|Wenhao Li et.al.|[2606.31519](http://arxiv.org/abs/2606.31519)|null|
@@ -3797,7 +3797,7 @@
 |**2026-04-19**|**Towards Self-Improving Error Diagnosis in Multi-Agent Systems**|Jiazheng Li et.al.|[2604.17658](http://arxiv.org/abs/2604.17658)|null|
 |**2026-04-19**|**Measuring Distribution Shift in User Prompts and Its Effects on LLM Performance**|Parker Seegmiller et.al.|[2604.17650](http://arxiv.org/abs/2604.17650)|null|
 |**2026-04-19**|**ThreadSumm: Summarization of Nested Discourse Threads Using Tree of Thoughts**|Olubusayo Olabisi et.al.|[2604.17648](http://arxiv.org/abs/2604.17648)|null|
-|**2026-04-19**|**BioVLM: Routing Prompts, Not Parameters, for Cross-Modality Generalization in Biomedical VLMs**|Mainak Singha et.al.|[2604.17629](http://arxiv.org/abs/2604.17629)|null|
+|**2026-04-19**|**BioVLM: Routing Prompts, Not Parameters, for Cross-Modality Generalization in Biomedical VLMs**|Mainak Singha et.al.|[2604.17629](http://arxiv.org/abs/2604.17629)|**[link](https://github.com/mainaksingha01/BioVLM)**|
 |**2026-04-19**|**Does Welsh media need a review? Detecting bias in Nation.Cymru's political reporting**|Cai Parry-Jones et.al.|[2604.17628](http://arxiv.org/abs/2604.17628)|null|
 |**2026-04-19**|**SLO-Guard: Crash-Aware, Budget-Consistent Autotuning for SLO-Constrained LLM Serving**|Christian Lysenstøen et.al.|[2604.17627](http://arxiv.org/abs/2604.17627)|null|
 |**2026-04-19**|**Toward Reusability of AI Models Using Dynamic Updates of AI Documentation**|Peter Bajcsy et.al.|[2604.17626](http://arxiv.org/abs/2604.17626)|null|
@@ -3904,7 +3904,7 @@
 |**2026-04-15**|**TLoRA+: A Low-Rank Parameter-Efficient Fine-Tuning Method for Large Language Models**|Yarui Cao et.al.|[2604.13368](http://arxiv.org/abs/2604.13368)|null|
 |**2026-04-14**|**Cross-Domain Query Translation for Network Troubleshooting: A Multi-Agent LLM Framework with Privacy Preservation and Self-Reflection**|Nguyen Phuc Tran et.al.|[2604.13353](http://arxiv.org/abs/2604.13353)|null|
 |**2026-04-14**|**When Less Latent Leads to Better Relay: Information-Preserving Compression for Latent Multi-Agent LLM Collaboration**|Yiping Li et.al.|[2604.13349](http://arxiv.org/abs/2604.13349)|null|
-|**2026-04-14**|**AgentSPEX: An Agent SPecification and EXecution Language**|Pengcheng Wang et.al.|[2604.13346](http://arxiv.org/abs/2604.13346)|null|
+|**2026-04-14**|**AgentSPEX: An Agent SPecification and EXecution Language**|Pengcheng Wang et.al.|[2604.13346](http://arxiv.org/abs/2604.13346)|**[link](https://github.com/ScaleML/AgentSPEX)**|
 |**2026-04-14**|**Multi-Agent Object Detection Framework Based on Raspberry Pi YOLO Detector and Slack-Ollama Natural Language Interface**|Vladimir Kalušev et.al.|[2604.13345](http://arxiv.org/abs/2604.13345)|null|
 |**2026-04-14**|**Text-Attributed Knowledge Graph Enrichment with Large Language Models for Medical Concept Representation**|Mohsen Nayebi Kerdabadi et.al.|[2604.13331](http://arxiv.org/abs/2604.13331)|null|
 |**2026-04-14**|**Multi-Task LLM with LoRA Fine-Tuning for Automated Cancer Staging and Biomarker Extraction**|Jiahao Shao et.al.|[2604.13328](http://arxiv.org/abs/2604.13328)|null|
@@ -5452,7 +5452,7 @@
 |**2026-01-15**|**Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale**|Yi Liu et.al.|[2601.10338](http://arxiv.org/abs/2601.10338)|null|
 |**2026-01-15**|**Think-Then-Generate: Reasoning-Aware Text-to-Image Diffusion with LLM Encoders**|Siqi Kou et.al.|[2601.10332](http://arxiv.org/abs/2601.10332)|null|
 |**2026-01-15**|**An Efficient Long-Context Ranking Architecture With Calibrated LLM Distillation: Application to Person-Job Fit**|Warren Jouanneau et.al.|[2601.10321](http://arxiv.org/abs/2601.10321)|null|
-|**2026-01-15**|**The Straight and Narrow: Do LLMs Possess an Internal Moral Path?**|Luoming Hu et.al.|[2601.10307](http://arxiv.org/abs/2601.10307)|null|
+|**2026-01-15**|**The Straight and Narrow: Do LLMs Possess an Internal Moral Path?**|Luoming Hu et.al.|[2601.10307](http://arxiv.org/abs/2601.10307)|**[link](https://github.com/Si1entt/Moral)**|
 |**2026-01-15**|**Evidence-Augmented Policy Optimization with Reward Co-Evolution for Long-Context Reasoning**|Xin Guan et.al.|[2601.10306](http://arxiv.org/abs/2601.10306)|null|
 |**2026-01-15**|**Reasoning Hijacking: Subverting LLM Classification via Decision-Criteria Injection**|Yuansen Liu et.al.|[2601.10294](http://arxiv.org/abs/2601.10294)|null|
 |**2026-01-15**|**Queueing-Aware Optimization of Reasoning Tokens for Accuracy-Latency Trade-offs in LLM Servers**|Emre Ozbas et.al.|[2601.10274](http://arxiv.org/abs/2601.10274)|null|
@@ -5968,7 +5968,7 @@
 |**2025-12-23**|**LLM-Based Authoring of Agent-Based Narratives through Scene Descriptions**|Vinayak Regmi et.al.|[2512.20550](http://arxiv.org/abs/2512.20550)|null|
 |**2025-12-23**|**ARBITER: AI-Driven Filtering for Role-Based Access Control**|Michele Lorenzo et.al.|[2512.20535](http://arxiv.org/abs/2512.20535)|null|
 |**2025-12-23**|**Benchmarking LLMs for Predictive Applications in the Intensive Care Units**|Chehak Malhotra et.al.|[2512.20520](http://arxiv.org/abs/2512.20520)|null|
-|**2025-12-24**|**Step-DeepResearch Technical Report**|Chen Hu et.al.|[2512.20491](http://arxiv.org/abs/2512.20491)|null|
+|**2025-12-24**|**Step-DeepResearch Technical Report**|Chen Hu et.al.|[2512.20491](http://arxiv.org/abs/2512.20491)|**[link](https://github.com/hehamalainen/Step-DeepResearch)**|
 |**2025-12-23**|**SweRank+: Multilingual, Multi-Turn Code Ranking for Software Issue Localization**|Revanth Gangi Reddy et.al.|[2512.20482](http://arxiv.org/abs/2512.20482)|null|
 |**2025-12-24**|**Coherence in the brain unfolds across separable temporal regimes**|Davide Stauba et.al.|[2512.20481](http://arxiv.org/abs/2512.20481)|null|
 |**2025-12-23**|**Laser: Governing Long-Horizon Agentic Search via Structured Protocol and Context Register**|Shuting Wang et.al.|[2512.20458](http://arxiv.org/abs/2512.20458)|null|
@@ -7193,7 +7193,7 @@
 |**2025-10-21**|**Dynamic Evaluation for Oversensitivity in LLMs**|Sophia Xiao Pu et.al.|[2510.19005](http://arxiv.org/abs/2510.19005)|null|
 |**2025-10-21**|**Robust Driving QA through Metadata-Grounded Context and Task-Specific Prompts**|Seungjun Yu et.al.|[2510.19001](http://arxiv.org/abs/2510.19001)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
