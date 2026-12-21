@@ -2442,7 +2442,7 @@
 |**2026-07-15**|**Automatic Ordinary Differential Equations Discovery For Biological Systems Using Large Language Model Powered Agentic System**|David Krongauz et.al.|[2607.13608](http://arxiv.org/abs/2607.13608)|null|
 |**2026-07-15**|**Analogical Deep Research: Retrieving and Integrating Historical Analogies for Foresight Analysis**|Yongqiang Chen et.al.|[2607.13602](http://arxiv.org/abs/2607.13602)|null|
 |**2026-07-15**|**Protective Capacity Hallucination: When Large Language Models Claim Nonexistent Capabilities**|Eunna Lee et.al.|[2607.13596](http://arxiv.org/abs/2607.13596)|null|
-|**2026-07-15**|**SAFETY SENTRY: Context-Aware Human Intervention via EXECUTE-ASK-REFUSE Routing**|Tianyu Chen et.al.|[2607.13594](http://arxiv.org/abs/2607.13594)|null|
+|**2026-07-15**|**SAFETY SENTRY: Context-Aware Human Intervention via EXECUTE-ASK-REFUSE Routing**|Tianyu Chen et.al.|[2607.13594](http://arxiv.org/abs/2607.13594)|**[link](https://github.com/tychenn/Safety-Sentry)**|
 |**2026-07-15**|**Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents**|Eric Hanchen Jiang et.al.|[2607.13591](http://arxiv.org/abs/2607.13591)|null|
 |**2026-07-15**|**Cost-Pragmatic Quality Gating and Selection-Fusion Multi-Model Combiners for BioASQ Phases A+ and B**|Dima Galat et.al.|[2607.13551](http://arxiv.org/abs/2607.13551)|null|
 |**2026-07-15**|**JW-ASTClaw: A Generalizable Multi-Agent Framework for Autonomous Solar Telescope and Its Implementation within Chinese Meridian Project**|Li-Yue Tong et.al.|[2607.13549](http://arxiv.org/abs/2607.13549)|null|
@@ -4861,9 +4861,9 @@
 |**2026-02-25**|**ARLArena: A Unified Framework for Stable Agentic Reinforcement Learning**|Xiaoxuan Wang et.al.|[2602.21534](http://arxiv.org/abs/2602.21534)|null|
 |**2026-02-25**|**Reasoning-Driven Design of Single Atom Catalysts via a Multi-Agent Large Language Model Framework**|Dong Hyeon Mok et.al.|[2602.21533](http://arxiv.org/abs/2602.21533)|null|
 |**2026-02-25**|**One Brain, Omni Modalities: Towards Unified Non-Invasive Brain Decoding with Large Language Models**|Changli Tang et.al.|[2602.21522](http://arxiv.org/abs/2602.21522)|null|
-|**2026-02-25**|**Training Generalizable Collaborative Agents via Strategic Risk Aversion**|Chengrui Qu et.al.|[2602.21515](http://arxiv.org/abs/2602.21515)|null|
+|**2026-02-25**|**Training Generalizable Collaborative Agents via Strategic Risk Aversion**|Chengrui Qu et.al.|[2602.21515](http://arxiv.org/abs/2602.21515)|**[link](https://github.com/crqu/srpo)**|
 |**2026-02-25**|**Beyond Refusal: Probing the Limits of Agentic Self-Correction for Semantic Sensitive Information**|Umid Suleymanov et.al.|[2602.21496](http://arxiv.org/abs/2602.21496)|null|
-|**2026-02-25**|**GradAlign: Gradient-Aligned Data Selection for LLM Reinforcement Learning**|Ningyuan Yang et.al.|[2602.21492](http://arxiv.org/abs/2602.21492)|null|
+|**2026-02-25**|**GradAlign: Gradient-Aligned Data Selection for LLM Reinforcement Learning**|Ningyuan Yang et.al.|[2602.21492](http://arxiv.org/abs/2602.21492)|**[link](https://github.com/StigLidu/GradAlign)**|
 |**2026-02-25**|**Evaluating the Usage of African-American Vernacular English in Large Language Models**|Deja Dunlap et.al.|[2602.21485](http://arxiv.org/abs/2602.21485)|null|
 |**2026-02-25**|**Both Ends Count! Just How Good are LLM Agents at "Text-to-Big SQL"?**|Germán T. Eizaguirre et.al.|[2602.21480](http://arxiv.org/abs/2602.21480)|null|
 |**2026-02-25**|**Pancake: Hierarchical Memory System for Multi-Agent LLM Serving**|Zhengding Hu et.al.|[2602.21477](http://arxiv.org/abs/2602.21477)|null|
@@ -4872,7 +4872,7 @@
 |**2026-02-24**|**Adversarial Intent is a Latent Variable: Stateful Trust Inference for Securing Multimodal Agentic RAG**|Inderjeet Singh et.al.|[2602.21447](http://arxiv.org/abs/2602.21447)|null|
 |**2026-02-24**|**MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning**|Jesse He et.al.|[2602.21442](http://arxiv.org/abs/2602.21442)|null|
 |**2026-02-24**|**Overconfident Errors Need Stronger Correction: Asymmetric Confidence Penalties for Reinforcement Learning**|Yuanda Xu et.al.|[2602.21420](http://arxiv.org/abs/2602.21420)|null|
-|**2026-02-24**|**MemoPhishAgent: Memory-Augmented Multi-Modal LLM Agent for Phishing URL Detection**|Xuan Chen et.al.|[2602.21394](http://arxiv.org/abs/2602.21394)|null|
+|**2026-02-24**|**MemoPhishAgent: Memory-Augmented Multi-Modal LLM Agent for Phishing URL Detection**|Xuan Chen et.al.|[2602.21394](http://arxiv.org/abs/2602.21394)|**[link](https://github.com/XuanChen-xc/MemoPhishAgent)**|
 |**2026-02-24**|**Interleaved Head Attention**|Sai Surya Duvvuri et.al.|[2602.21371](http://arxiv.org/abs/2602.21371)|null|
 |**2026-02-24**|**A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives**|Dmitrii Pantiukhin et.al.|[2602.21351](http://arxiv.org/abs/2602.21351)|null|
 |**2026-02-24**|**Alignment-Weighted DPO: A principled reasoning approach to improve safety alignment**|Mengxuan Hu et.al.|[2602.21346](http://arxiv.org/abs/2602.21346)|null|

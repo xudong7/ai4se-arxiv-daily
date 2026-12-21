@@ -1516,7 +1516,7 @@ layout: default
 |**2026-09-10**|**Explainability Assistant: A Conversational XAI Interface for Interpreting Energy Consumption Models**|Rodion Krjutškov et.al.|[2609.11860](http://arxiv.org/abs/2609.11860)|null|
 |**2026-09-10**|**From Parameters to Answers: How LLMs Retrieve and Use Their Internal Knowledge**|Wenkang Wei et.al.|[2609.11859](http://arxiv.org/abs/2609.11859)|null|
 |**2026-09-10**|**BlueSTAR: Tiered Agentic Architecture for Autonomous Cyber Defense**|Simona Boboila et.al.|[2609.11852](http://arxiv.org/abs/2609.11852)|null|
-|**2026-09-10**|**An analysis of the relationship of input metrics**|Addison Crump et.al.|[2609.11824](http://arxiv.org/abs/2609.11824)|null|
+|**2026-09-10**|**An analysis of the relationship of input metrics**|Addison Crump et.al.|[2609.11824](http://arxiv.org/abs/2609.11824)|**[link](https://github.com/aduquet/Using-Rule-Mining-for-Automatic-Test-Oracle-Generation)**|
 |**2026-09-10**|**SpecGuard: Inference-Time Backdoor Detection For Free**|Rui Wen et.al.|[2609.11799](http://arxiv.org/abs/2609.11799)|null|
 |**2026-09-10**|**Whisper-Based Speech Transcription from Videos Across Multiple Languages for Cross-Cultural Understanding**|Michael Picheny et.al.|[2609.11772](http://arxiv.org/abs/2609.11772)|null|
 |**2026-09-10**|**Recognizing Is Not Reversing: A Controlled Inversion Test of Fact-Preserving News Framing**|Yi Liu et.al.|[2609.11769](http://arxiv.org/abs/2609.11769)|null|
@@ -3815,7 +3815,7 @@ layout: default
 |**2026-04-20**|**How Creative Are Large Language Models in Generating Molecules?**|Wen Tao et.al.|[2604.18031](http://arxiv.org/abs/2604.18031)|null|
 |**2026-04-20**|**CodePivot: Bootstrapping Multilingual Transpilation in LLMs via Reinforcement Learning without Parallel Corpora**|Shangyu Li et.al.|[2604.18027](http://arxiv.org/abs/2604.18027)|null|
 |**2026-04-20**|**Topology-Aware LLM-Driven Social Simulation: A Unified Framework for Efficient and Realistic Agent Dynamics**|Yuwei Xu et.al.|[2604.18011](http://arxiv.org/abs/2604.18011)|null|
-|**2026-04-20**|**Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation**|Nuo Chen et.al.|[2604.18005](http://arxiv.org/abs/2604.18005)|null|
+|**2026-04-20**|**Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation**|Nuo Chen et.al.|[2604.18005](http://arxiv.org/abs/2604.18005)|**[link](https://github.com/NuoJohnChen/MAS_Diversity)**|
 |**2026-04-20**|**SELF-EMO: Emotional Self-Evolution from Recognition to Consistent Expression**|Shaowei Zhang et.al.|[2604.18003](http://arxiv.org/abs/2604.18003)|null|
 |**2026-04-20**|**AIT Academy: Cultivating the Complete Agent with a Confucian Three-Domain Curriculum**|Jiaqi Li et.al.|[2604.17989](http://arxiv.org/abs/2604.17989)|null|
 |**2026-04-20**|**Employing General-Purpose and Biomedical Large Language Models with Advanced Prompt Engineering for Pharmacoepidemiologic Study Design**|Xinyao Zhang et.al.|[2604.17988](http://arxiv.org/abs/2604.17988)|null|
